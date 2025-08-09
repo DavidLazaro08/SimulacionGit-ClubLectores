@@ -38,9 +38,21 @@ Estamos encantados de recibirte y esperamos que disfrutes de esta experiencia li
 
 ---
 
+## Autores
+- [Alberto Estepa Gómez](https://github.com/SantanaOlmo)
+- [David Gutiérrez Ortiz](https://github.com/DavidLazaro08)
+
+## Repositorio original
+https://github.com/SantanaOlmo/ProyectoFinalEntornos
+
+---
+
 ## Contáctanos
 [![imagen](imagenes/whatsapplogo.png)](https://wa.me/34644208608) 
 
 [![imagen](imagenes/emaillogopng.png)](mailto:alberto16166@alumnos.ilerna.com)
 
 [![imagen](imagenes/githublogopng.png)](https://github.com/SantanaOlmo)
+
+
+
